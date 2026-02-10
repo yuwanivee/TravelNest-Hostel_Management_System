@@ -1,0 +1,229 @@
+
+
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #fff;
+}
+
+.logo img {
+    height: 50px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #2e2e2e;
+    font-weight: bold;
+}
+
+.hero {
+    position: relative;
+    height: 50vh;
+    background-image: url('images/1.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.hero .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.hero-content {
+    position: relative;
+    color: #fff;
+    text-align: center;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+}
+
+.hero-content span {
+    font-size: 4rem;
+    color: #e5c17c;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #e5c17c;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.btn:hover {
+    background-color: #d4a658;
+}
+.fa-user-circle {
+    margin-right: 8px; /* Spacing between the icon and the text */
+    font-size: 22px; /* Size of the login icon */
+}
+
+#menu-btn {
+    font-size: 24px;
+    cursor: pointer;
+}
+
+#menu-btn:hover {
+    color: #e5c17c;
+}
+
+.col{
+      display: flex;            
+    justify-content: center;  
+    align-items: center;       
+    flex-wrap: wrap;           
+    margin: 0 auto;           
+    padding: 20px;   
+}
+
+
+h5{
+    font-size: 40px;
+    color:#fff
+}
+h2{
+    font-size: 20px;
+    color: black;
+}
+.card:hover{
+    transform: translateY(-10px);
+    background-color: deeppink;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700&display=swap');
+
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700&display=swap');
+
+
+@keyframes animateWave{
+    0%
+    {
+        background-position-x: 1000px;
+    }
+    100%
+    {
+        background-position-x: 0px;
+    }
+}
+
+
+@keyframes animateWave_02{
+    0%
+    {
+        background-position-x: 0px;
+    }
+    100%
+    {
+        background-position-x: 1000px;
+    }
+    }
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+.hotel-booking {
+    display: flex;
+    align-items: right;
+    justify-content: center;
+    padding: 50px;
+    background-color: #fff; /* Background color to make it clean */
+}
+
+.hotel-booking .left {
+    flex: 1;
+    text-align: right; /* Align the image to the right */
+}
+
+.hotel-booking .left img {
+   
+    hight: 100%;
+    width: 500px; /* Adjust based on how wide you want the image */
+   
+    
+}
+
+.hotel-booking .right {
+    flex: 1;
+    background-color: #2b2f34;
+    color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    margin-left: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.hotel-booking .right h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #ffdd57;
+}
+
+.hotel-booking .right ul {
+    list-style: none;
+    padding: 10px;
+}
+
+.hotel-booking .right ul li {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.hotel-booking .right ul li i {
+    color: #ffdd57;
+    margin-right: 10px;
+}
+
+
+@media (max-width: 768px) {
+    .hotel-booking {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .hotel-booking .right {
+        margin-right: 0;
+        margin-top: 20px;
+    }
+
+    .hotel-booking .left img {
+        max-width: 100%;
+        hight:20%
+    }
+}

@@ -1,0 +1,75 @@
+@charset "UTF-8";
+footer {
+    background-color: #2b2f34;
+    color: #fff;
+    padding: 40px 0;
+    text-align: center;
+    position: relative;
+    width: 100%;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-container .social-icons ul {
+    padding: 0;
+    margin: 20px 0;
+    list-style: none;
+}
+
+.footer-container .social-icons ul li {
+    display: inline-block;
+    margin: 0 10px;
+}
+
+.footer-container .social-icons ul li a {
+    font-size: 24px;
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-container .social-icons ul li a:hover {
+    color: #ffdd57; /* Hover color for social icons */
+}
+
+.footer-container .footer-menu ul {
+    padding: 0;
+    list-style: none;
+    margin-bottom: 20px;
+}
+
+.footer-container .footer-menu ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+.footer-container .footer-menu ul li a {
+    color: #fff;
+    text-decoration: none;
+    opacity: 0.7;
+    transition: opacity 0.3s;
+}
+
+.footer-container .footer-menu ul li a:hover {
+    opacity: 1;
+}
+
+footer p {
+    font-size: 1rem;
+    margin: 15px 0 0;
+}
+
+@media (max-width: 768px) {
+    .footer-container .footer-menu ul li {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .footer-container .social-icons ul li {
+        display: block;
+        margin: 10px 0;
+    }
+}
